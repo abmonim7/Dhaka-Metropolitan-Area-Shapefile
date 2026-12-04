@@ -1,0 +1,3 @@
+Layer,Available_Components,Missing_Required_Components,Projection_File
+DHAKA/Physical_Feature.gdb/Ov_Airport_Height_Zone.shp,".cpg, .dbf, .prj, .sbn, .sbx, .shp, .shx",None,True
+DHAKA/Physical_Feature.gdb/Ov_Suitability_GSB_BTM.shp,".cpg, .dbf, .prj, .sbn, .sbx, .shp, .shx",None,True

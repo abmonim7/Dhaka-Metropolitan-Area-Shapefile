@@ -1,0 +1,11 @@
+Dhaka Metropolitan Area Shapefile Dataset
+
+Archive size: 313.22 MiB
+Extracted size: 1114.00 MiB
+Shapefiles detected: 2
+Successfully inspected: 2
+Inspection errors: 0
+Known feature records: 3,317
+Attribute definitions: 20
+Total files: 126
+SHA-256: 60ed8f78435faae30e00b6c258b72304996cb0353963af769320be6874ce313d
